@@ -29,3 +29,6 @@ Project/
 
 ## Why this tool
 This tool was created as a simple pipeline utility to simulate render queue workflows, versioning, and render organisation used in VFX and real-time production pipelines.
+
+## Purpose
+This project was created to practice the development of pipeline tools, automation, and workflow organisation for real-time and VFX production environments.
